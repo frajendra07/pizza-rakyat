@@ -1,0 +1,20 @@
+{
+    "editor.suggestOnTriggerCharacters": true,
+"editor.acceptSuggestionOnEnter": "off",
+"editor.quickSuggestions": {
+    "other": false,
+    "comments": false,
+    "strings": false
+},
+"editor.inlineSuggest.enabled": true,
+"emmet.useInlineCompletions": true,
+"editor.suggest.preview": false,
+"editor.suggest.showUsers": false,
+"python-envs.pythonProjects": [
+    {
+        "path": "main",
+        "envManager": "ms-python.python:venv",
+        "packageManager": "ms-python.python:pip"
+    }
+]
+}

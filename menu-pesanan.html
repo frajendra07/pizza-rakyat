@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Lengkap - Pizza Rakyat</title>
+    <link rel="stylesheet" href="main/asset/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html"><img src="main/asset/image/Logo.png" alt="Pizza Rakyat Logo" class="logo-img"></a>
+            </div>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                &#9776; </div>
+
+            <div class="nav-links" id="sidebarMenu">
+
+                <div class="close-btn-sidebar" onclick="toggleMenu()">&times;</div>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="https://wa.me/62882022638246">Contact</a></li>
+                    <!-- <li><a href="#" class="btn-order">Order Now</a></li> -->
+                </ul>
+            </div>
+        </nav>
+
+    <header class="menu-header">
+        <h1>Menu Lengkap Pizza Rakyat</h1>
+        <p>Dari varian klasik hingga kreasi premium, temukan rasa favoritmu di sini.</p>
+    </header>
+
+    <section class="full-menu-section">
+
+        <h2 class="category-title">Pizza Premium</h2>
+        <div class="menu-grid" id="premium-grid">
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/Classic Meat Lover's.png" alt="Meat Lover Rakyat" class="menu-img">
+                <div class="menu-info">
+                    <h3>Meat Lover Rakyat</h3>
+                    <p class="menu-desc">Sosis sapi, smoked beef, daging cincang, dengan keju mozzarella melimpah.</p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 45.000</span>
+                        <button class="btn-buy" onclick="addToCart('meat-lover', 45000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/Ultimate Double Cheese.png" alt="Cheese Royal" class="menu-img">
+                <div class="menu-info">
+                    <h3>Cheese Royal</h3>
+                    <p class="menu-desc">Ekstra keju mozzarella, cheddar, dan saus keju spesial yang lumer di mulut.</p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 38.000</span>
+                        <button class="btn-buy" onclick="addToCart('cheese-royal', 38000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/The Garden Fresh Supreme.png" alt="The Garden Fresh Supreme" class="menu-img">
+                <div class="menu-info">
+                    <h3 class="spicy-title">The Garden Fresh Supreme</h3>
+                    <p class="menu-desc">Menampilkan tekstur yang kaya dengan irisan jamur kancing, jagung manis, dan potongan tomat merah.</p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 42.000</span>
+                        <button class="btn-buy" onclick="addToCart('the-garden-fresh-supreme', 42000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/Smoky BBQ Beef & Corn.png" alt="Smoky BBQ Beef" class="menu-img">
+                <div class="menu-info">
+                    <h3>Smoky BBQ Beef & Corn</h3>
+                    <p class="menu-desc">Daging sapi BBQ yang lembut, ditambahkan dengan jagung manis dan saus spesial.
+                    </p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 48.000</span>
+                        <button class="btn-buy" onclick="addToCart('smoky-bbq-beef', 48000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/Savory Meat & Herbs.png" alt="Savory Meat & Herbs" class="menu-img">
+                <div class="menu-info">
+                    <h3>Savory Meat & Herbs</h3>
+                    <p class="menu-desc">Kombinasi daging sapi gurih dengan rempah-rempah segar yang menggugah selera.
+                    </p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 48.000</span>
+                        <button class="btn-buy" onclick="addToCart('savory-meat-and-herbs', 48000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/Mediterranean Veggie Blast.png" alt="Mediterranean Veggie Blast" class="menu-img">
+                <div class="menu-info">
+                    <h3>Mediterranean Veggie Blast</h3>
+                    <p class="menu-desc">Kombinasi sayuran segar dari mediterania dengan saus tarama yang lezat.
+                    </p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 48.000</span>
+                        <button class="btn-buy" onclick="addToCart('mediterranean-veggie-blast', 48000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <h2 class="category-title" style="margin-top: 60px;">Pizza Klasik</h2>
+        <div class="menu-grid" id="klasik-grid">
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/Golden Quattro Formaggi.png" alt="Golden Quattro Formaggi" class="menu-img">
+                <div class="menu-info">
+                    <h3>Golden Quattro Formaggi</h3>
+                    <p class="menu-desc">Kombinasi empat jenis keju yang lezat dan gurih.</p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 30.000</span>
+                        <button class="btn-buy" onclick="addToCart('golden-quattro-formaggi', 30000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/BBQ Chicken  Tuna Melt.png" alt="BBQ Chicken Tuna Melt" class="menu-img">
+                <div class="menu-info">
+                    <h3>BBQ Chicken Tuna Melt</h3>
+                    <p class="menu-desc">Kombinasi daging ayam BBQ dan tuna yang lezat dengan saus spesial.
+                    </p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 35.000</span>
+                        <button class="btn-buy" onclick="addToCart('bbq-chicken-tuna-melt', 35000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="main/asset/image/Menu/Food/The Classic New York Cheese.png" alt="The Classic New York Cheese" class="menu-img">
+                <div class="menu-info">
+                    <h3>The Classic New York Cheese</h3>
+                    <p class="menu-desc">Kombinasi keju mozzarella dan sambal yang lezat.</p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 33.000</span>
+                        <button class="btn-buy" onclick="addToCart('the-classic-new-york-cheese', 33000)">Tambah</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <h2 class="category-title" style="margin-top: 60px;">Minuman</h2>
+        <div class="menu-grid" id="minuman-grid">
+            
+        </div>
+
+        </div>
+
+        <h2 class="category-title" style="margin-top: 60px;">Dessert</h2>
+        <div class="menu-grid" id="dessert-grid">
+
+        </div>
+
+    </section>
+    <div id="floatingCart" class="floating-cart" onclick="openCartModal()">
+        <div class="cart-left">
+            <span class="cart-icon">🛒</span>
+            <span id="cartItemCount">Cart - 1 Item</span>
+        </div>
+        <div class="cart-right">
+            <span id="cartTotal">Rp 0</span>
+        </div>
+    </div>
+    
+
+    <footer class="footer-light">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Lokasi</h4>
+                <p>Pizza Rakyat<br>Jl. Kenangan Rakyat No. 45,<br>Kalimantan Timur 76111<br>Indonesia</p>
+            </div>
+            <div class="footer-col">
+                <h4>Kontak</h4>
+                <p>Ada pertanyaan atau saran?<br>Silakan hubungi kami:</p>
+                <a href="mailto:halo@pizzarakyat.com" class="footer-email">halo@pizzarakyat.com</a>
+                <p>+62 (0) 812 3456 7890</p>
+            </div>
+            <div class="footer-col">
+                <h4>Jam Buka</h4>
+                <p>Kami buka setiap hari Senin - Minggu.<br>Dari 10:00 hingga 22:00 WIB</p>
+            </div>
+            <div class="footer-col">
+                <h4>Sosial Media</h4>
+                <div class="social-icons">
+                    <a href="#" class="icon-circle"><img src="main/asset/image/social/facebook.png" alt="Facebook"
+                            class="avatar-img"></a>
+                    <a href="#" class="icon-circle"><img src="main/asset/image/social/twitter.png" alt="Twitter"
+                            class="avatar-img"></a>
+                    <a href="#" class="icon-circle"><img src="main/asset/image/social/instagram.png" alt="Instagram"
+                            class="avatar-img"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pizza Rakyat.</p>
+        </div>
+    </footer>
+
+    <div id="cartModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 400px;">
+            <div class="modal-header">
+                <h2>Keranjang Pesanan</h2>
+                <span class="close-btn" onclick="closeCartModal()">&times;</span>
+            </div>
+            
+            <div class="modal-body">
+                <div id="cartItemsList" class="cart-items-container"></div>
+                
+                <div class="cart-total-row">
+                    <strong>Total Pembayaran:</strong>
+                    <strong id="cartModalTotal" style="color: var(--merah-tombol);">Rp 0</strong>
+                </div>
+                
+                <button class="btn-buy" style="width: 100%; margin-top: 20px; padding: 12px; font-size: 16px;" onclick="checkoutWhatsApp()">
+                    Beli via WhatsApp 💬
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="main/script.js"></script>
+</body>
+
+</html>

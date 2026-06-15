@@ -1,0 +1,93 @@
+<div id="orderModal" class="modal-overlay">
+    <div class="modal-content form-modal">
+
+        <div class="modal-header">
+            <h2>Order Detail</h2>
+            <button class="close-btn" id="closeIcon">&times;</button>
+        </div>
+
+        <div class="modal-tabs">
+            <button class="tab-btn active" onclick="openTab('delivery', this)">Delivery</button>
+            <button class="tab-btn" onclick="openTab('takeaway', this)">Takeaway</button>
+            <button class="tab-btn" onclick="openTab('reservasi', this)">Reservasi</button>
+        </div>
+
+        <div class="modal-body">
+            <div id="tab-delivery" class="tab-content">
+                <div class="search-maps-wrapper">
+                    <input type="text" class="form-input" id="input-lokasi"
+                        placeholder="Ketik alamat atau nama gedung...">
+
+                    <div class="button-group-maps">
+                        <button type="button" class="btn-locate" onclick="bukaMap(event)">📍 Pilih di Map</button>
+                        <button type="button" class="btn-current-loc" onclick="ambilLokasiSaatIni(event)">
+                            🎯 Gunakan Lokasi Saat Ini
+                        </button>
+                    </div>
+
+                    <div id="map-wrapper" style="display: none; margin-top: 15px;">
+                        <div id="map" style="height: 250px; width: 100%; border-radius: 8px; z-index: 1;"></div>
+                        <p style="font-size: 12px; color: #666; margin-top: 5px;">*Klik pada peta atau geser pin merah
+                            ke lokasi pengiriman</p>
+                    </div>
+                </div>
+
+                <div class="form-group-row" style="margin-top: 15px;">
+                    <div class="form-group half">
+                        <label>Waktu <span class="required">*</span></label>
+                        <input type="text" id="input-waktu" class="form-input time-trigger" placeholder="Pilih Jam"
+                            readonly>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-takeaway" class="tab-content" style="display: none;">
+                <div class="form-group-row">
+                    <!--<div class="form-group half">
+                        <label>Tanggal <span class="required">*</span></label>
+                            <input type="text" class="form-input date-trigger" placeholder="Pilih Tanggal" readonly> 
+                    </div>-->
+                    <div class="form-group half">
+                        <label>Waktu Ambil <span class="required">*</span></label>
+                        <input type="text" id="input-waktu-ambil" class="form-input time-trigger"
+                            placeholder="Pilih Jam" readonly>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Pickup Point (Opsional)</label>
+                    <input type="text" id="input-plat" class="form-input"
+                        placeholder="Ketik No Plat (Contoh: KT 1234 AB)">
+                </div>
+            </div>
+
+            <div id="tab-reservasi" class="tab-content" style="display: none;">
+                <div class="form-group">
+                    <label>Nama Pemesan <span class="required">*</span></label>
+                    <input type="text" id="input-nama" class="form-input" placeholder="Masukkan nama untuk reservasi">
+                </div>
+                <div class="form-group-row">
+                    <div class="form-group half">
+                        <label>Tanggal <span class="required">*</span></label>
+                        <input type="text" id="input-tanggal" class="form-input date-trigger"
+                            placeholder="Pilih Tanggal" readonly>
+                    </div>
+                    <div class="form-group half">
+                        <label>Waktu Datang <span class="required">*</span></label>
+                        <input type="text" id="input-waktu-reservasi" class="form-input time-trigger"
+                            placeholder="Pilih Jam" readonly>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Jumlah Orang <span class="required">*</span></label>
+                    <input type="number" id="input-orang" class="form-input" placeholder="Contoh: 2" min="1">
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-footer">
+            <button class="btn-outline" id="closeBtn">Close</button>
+            <button type="button" class="btn-buy" onclick="lanjutKePemesanan(event)">Confirm</button>
+        </div>
+
+    </div>
+</div>

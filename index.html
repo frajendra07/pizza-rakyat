@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Rakyat</title>
+    <link rel="stylesheet" href="main/asset/css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html"><img src="main/asset/image/Logo.png" alt="Pizza Rakyat Logo" class="logo-img"></a>
+            </div>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                &#9776; </div>
+
+            <div class="nav-links" id="sidebarMenu">
+
+                <div class="close-btn-sidebar" onclick="toggleMenu()">&times;</div>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="https://wa.me/62882022638246">Contact</a></li>
+                    <li><a href="#" class="btn-order">Order Now</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="hero">
+            <div>
+                <h1>Dari Rakyat, <br>Untuk Perut Rakyat.</h1>
+            </div>
+            <img src="main/asset/image/banner/Pizza.png" alt="Pizza Banner" class="hero-image">
+        </div>
+    </header>
+
+    <section class="order-option">
+
+        <a href="#" class="option-card" id="card-delivery">
+            <img src="main/asset/image/order/Delivery.png" alt="Delivery Icon" class="option-icon">
+            <span>Delivery</span>
+        </a>
+
+        <a href="#" class="option-card" id="card-takeaway">
+            <img src="main/asset/image/order/Takeaway.png" alt="Takeaway Icon" class="option-icon">
+            <span>Takeaway</span>
+        </a>
+
+        <a href="#" class="option-card" id="card-reservasi">
+            <img src="main/asset/image/order/Reservation.png" alt="Reservasi Icon" class="option-icon">
+            <span>Reservasi</span>
+        </a>
+
+    </section>
+
+
+
+    <section class="best-seller">
+        <div class="section-header">
+            <h2>Menu Best Seller</h2>
+            <p>Pilihan favorit perut rakyat minggu ini. Buktikan sendiri rasanya!</p>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-card" onclick="bukaKartu(this)">
+                <img src="main/asset/image/Banner/Classic Meat Lover's.png" alt="Classic Meat Lover's" class="menu-img">
+                <div class="menu-info">
+                    <h3>Meat Lover Rakyat</h3>
+                    <p class="menu-desc">Sosis sapi, smoked beef, daging cincang, dengan keju mozzarella melimpah.</p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 45.000</span>
+                        <button class="btn-buy" onclick="openModalWithTab('delivery')">Pesan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="bukaKartu(this)">
+                <img src="main/asset/image/Banner/Smoky BBQ Beef & Corn.png" alt="Smoky BBQ Beef & Corn"
+                    class="menu-img">
+                <div class="menu-info">
+                    <h3>Smoky BBQ Beef & Corn</h3>
+                    <p class="menu-desc">Daging sapi BBQ yang lembut, ditambahkan dengan jagung manis dan saus BBQ
+                        spesial.</p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 38.000</span>
+                        <button class="btn-buy" onclick="openModalWithTab('delivery')" href="">Pesan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="bukaKartu(this)">
+                <img src="main/asset/image/banner/The Garden Fresh Supreme.png" alt="The Garden Fresh Supreme"
+                    class="menu-img">
+                <div class="menu-info">
+                    <h3 class="spicy-title">The Garden Fresh Supreme</h3>
+                    <p class="menu-desc">Menampilkan tekstur yang kaya dengan irisan jamur kancing, jagung manis, dan
+                        potongan tomat merah.</p>
+                    <div class="menu-price-row">
+                        <span class="menu-price">Rp 42.000</span>
+                        <button class="btn-buy" onclick="openModalWithTab('delivery')">Pesan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="btn-center">
+            <a href="menu.html" class="btn-outline-large">Lihat Semua Menu &rarr;</a>
+        </div>
+    </section>
+    <section class="testimonial-section">
+        <div class="section-header">
+            <h2>Apa Kata Rakyat?</h2>
+            <p>Ribuan loyang telah terjual, ini kata mereka yang sudah mencicipi.</p>
+        </div>
+
+        <div class="testi-grid" >
+            <div class="testi-card">
+                <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">"Gila sih ini Meat Lover-nya! Toppingnya nggak pelit sama sekali. Adonannya empuk
+                    dan kejunya kerasa banget premiumnya. Bakal langganan terus!"</p>
+                <div class="testi-user">
+                    <div class="user-avatar">
+                        <img src="main/asset/image/user/Buchori.jpg.jpeg" alt="Buchori" class="avatar-img">
+                    </div>
+                    <div class="user-info">
+                        <strong>Buchori.</strong>
+                        <span>Mahasiswa</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testi-card">
+                <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">"Pesan buat acara keluarga, nyampe rumah masih panas. Spicy Tuna-nya juara,
+                    pedesnya pas dan nggak amis. Recommended banget buat makan bareng."</p>
+                <div class="testi-user">
+                    <div class="user-avatar">
+                        <img src="main/asset/image/user/ALEA.jpg" alt="Alea Avatar" class="avatar-img">
+                    </div>
+                    <div class="user-info">
+                        <strong>Alea</strong>
+                        <span>Mahasiswa</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testi-card">
+                <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">"Beneran pizza kualitas sultan tapi harga anak kos! Reservasi tempatnya juga
+                    gampang banget lewat webnya. Cozy banget buat nongkrong."</p>
+                <div class="testi-user">
+                    <div class="user-avatar">
+                        <img src="main/asset/image/user/BAPAK.jpeg" alt="Budi S. Avatar" class="avatar-img">
+                    </div>
+                    <div class="user-info">
+                        <strong>Firdaus.</strong>
+                        <span>Pekerja Kantoran</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card">
+                <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">"Enak banget! Meat Lover Rakyat sama Smoky BBQ Beef & Corn dua-duanya juara.
+                    Rasanya dapet, topping juga berasa. Nggak nyangka dengan harga segini bisa seenak ini. Packaging-nya
+                    juga rapi. Worth it banget!."</p>
+                <div class="testi-user">
+                    <div class="user-avatar">
+                        <img src="main/asset/image/user/Chandra.jpeg" alt="Chandra Avatar" class="avatar-img">
+                    </div>
+                    <div class="user-info">
+                        <strong>Chandra</strong>
+                        <span>Mahasiswa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <footer class="footer-light">
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h4>Lokasi</h4>
+                <p>Pizza Rakyat<br>
+                    Jl. Kenangan Rakyat No. 45,<br>
+                    Kalimantan Timur 76111<br>
+                    Indonesia</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Kontak</h4>
+                <p>Ada pertanyaan atau saran?<br>Silakan hubungi kami:</p>
+                <a href="mailto:halo@pizzarakyat.com" class="footer-email">halo@pizzarakyat.com</a>
+                <p>+62 (0) 882-022-638-246</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Jam Buka</h4>
+                <p>Kami buka setiap hari Senin - Minggu.<br>
+                    Dari 08:00 hingga 22:00 WITA</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Sosial Media</h4>
+                <div class="social-icons">
+                    <a href="#" class="icon-circle"> <img src="main/asset/image/social/facebook.png" alt="Facebook">
+                    </a>
+                    <a href="#" class="icon-circle">
+                        <img src="main/asset/image/social/twitter.png" alt="Twitter">
+                    </a>
+                    <a href="#" class="icon-circle">
+                        <img src="main/asset/image/social/instagram.png" alt="Instagram">
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pizza Rakyat.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/62882022638246" target="_blank" class="floating-wa">
+        <img src="main/asset/image/social/whatsappp.svg" alt="Chat WhatsApp" class="wa-icon">
+    </a>
+
+    <div id="modal-order-container"></div>
+    <div id="modal-time-container"></div>
+    <div id="modal-date-container"></div>
+
+    <script src="main/script.js"></script>
+</body>
+
+</html>
